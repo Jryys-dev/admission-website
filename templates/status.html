@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Status Pendaftaran{% endblock %}
+{% block content %}
+<h2>Status Pendaftaran Anda</h2>
+<p><strong>Nama:</strong> {{ student.full_name }}</p>
+<p><strong>Status:</strong> {{ student.status }}</p>
+<p>Jika ada pertanyaan, hubungi admin.</p>
+{% endblock %}

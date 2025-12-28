@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Beranda - Penerimaan Siswa Baru{% endblock %}
+{% block content %}
+<div class="hero">
+    <div class="hero-content">
+        <h1>Selamat Datang di Penerimaan Siswa Baru</h1>
+        <p><h5>Daftar sekarang untuk bergabung dengan sekolah kami.</h5></p>
+        <p><a href="{{ url_for('register_user') }}" class="btn btn-primary">Daftar Sekarang</a></p>
+    </div>
+</div>
+
+<div class="container">
+    <h2 class="text-center mb-4 fade-in">Mengapa Pilih Kami?</h2>
+    <div class="row">
+        <div class="col-md-4 text-center fade-in">
+            <div class="card">
+                <div class="card-body">
+                    <i class="fas fa-graduation-cap fa-3x text-primary mb-3"></i> <!-- Icon lebih relevan -->
+                    <h5 class="card-title">Program Unggulan</h5>
+                    <p class="card-text">Kami menawarkan program IPA, IPS, dan Bahasa.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 text-center fade-in">
+            <div class="card">
+                <div class="card-body">
+                    <i class="fas fa-building fa-3x text-primary mb-3"></i> <!-- Icon lebih relevan -->
+                    <h5 class="card-title">Fasilitas lengkap</h5>
+                    <p class="card-text">Lab, perpustakaan, dan olahraga.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 text-center fade-in">
+            <div class="card">
+                <div class="card-body">
+                    <i class="fas fa-check-circle fa-3x text-primary mb-3"></i> <!-- Icon lebih relevan -->
+                    <h5 class="card-title">Proses Mudah</h5>
+                    <p class="card-text">Daftar online tanpa ribet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<p></p>
+<p></p>
+
+<section class="testimonial">
+    <div class="container">
+        <h2 class="text-center mb-4 fade-in">Rapor Pendidikan</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card fade-in">
+                    <img src="https://via.placeholder.com/80x80?text=Kualitas" class="card-img-top rounded-circle mx-auto mt-3" alt="">
+                    <div class="card-body text-center">
+                        <h6 class="card-title">Kualitas Pembelajaran</h6>
+                        <p class="card-text">"BAIK"</p>
+                        <cite class="text-muted">- Naik dari tahun 2024</cite>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card fade-in">
+                    <img src="https://via.placeholder.com/80x80?text=Keamanan" class="card-img-top rounded-circle mx-auto mt-3" alt="">
+                    <div class="card-body text-center">
+                        <h6 class="card-title">Kondisi Keamanan Sekolah</h6>
+                        <p class="card-text">"BAIK"</p>
+                        <cite class="text-muted">- Naik dari tahun 2024</cite>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card fade-in">
+                    <img src="https://via.placeholder.com/80x80?text=Karakter" class="card-img-top rounded-circle mx-auto mt-3" alt="">
+                    <div class="card-body text-center">
+                        <h6 class="card-title">Karakter Murid</h6>
+                        <p class="card-text">"BAIK"</p>
+                        <cite class="text-muted">- Naik dari tahun 2024</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

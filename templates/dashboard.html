@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Dashboard Siswa{% endblock %}
+{% block content %}
+<h2>Dashboard Siswa</h2>
+{% if student %}
+    <p><strong>Status Pendaftaran:</strong> {{ student.status }}</p>
+    <p>Jika diterima, Anda akan diberitahu lebih lanjut.</p>
+{% else %}
+    <p>Anda belum mengisi form pendaftaran. <a href="{{ url_for('register') }}">Isi sekarang</a>.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+<h2>Daftar Pendaftaran</h2>
+<a href="{{ url_for('export_csv') }}" class="btn btn-success mb-3">Export ke CSV</a>
+{% if students %}
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Email</th>
+            <th>Status</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for student in students %}
+        <tr>
+            <td>{{ student.id }}</td>
+            <td>{{ student.nama }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.status }}</td>
+            <td>
+                <form method="POST" action="{{ url_for('update_status', student_id=student.id) }}">
+                    <select name="status" class="form-control d-inline w-auto">
+                        <option value="Pending" {% if student.status == 'Pending' %}selected{% endif %}>Pending</option>
+                        <option value="Approved" {% if student.status == 'Approved' %}selected{% endif %}>Approved</option>
+                        <option value="Rejected" {% if student.status == 'Rejected' %}selected{% endif %}>Rejected</option>
+                    </select>
+                    <button type="submit" class="btn btn-sm btn-primary">Update</button>
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>Belum ada pendaftaran siswa.</p>
+{% endif %}
+{% endblock %}

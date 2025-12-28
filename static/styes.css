@@ -1,0 +1,159 @@
+/* Import Font (jika belum di template) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset dan Font */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; color: #333; }
+
+/* Background untuk seluruh halaman */
+body {
+    background: url('/static/bg.jpg') no-repeat center center fixed; /* Ganti 'logo.png' dengan nama file background Anda, mis. 'background.jpg' */
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Button Stylish di Hero */
+.hero .btn {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ff6b6b 0%, #ffa500 100%);
+    border: none;
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero .btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.hero .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.6);
+    background: linear-gradient(90deg, #ffa500 0%, #ff6b6b 100%);
+}
+
+.hero .btn:hover::before {
+    left: 100%;
+}
+
+.hero .btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+}
+
+/* Overlay untuk readability jika background gelap */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8); /* Sesuaikan opacity untuk readability */
+    z-index: -1;
+}
+
+/* Layout Utama untuk Footer Sticky */
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1; /* Konten utama mengisi ruang, footer turun otomatis */
+    padding-bottom: 20px; /* Jarak dari footer */
+}
+
+footer {
+    background: #343a40;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+    margin-top: auto; /* Footer turun ke bawah */
+    position: relative; /* Tidak fixed, agar tidak mengambang */
+}
+
+/* Navbar dengan Logo */
+.navbar-brand img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* Hero Section */
+.hero {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Page Content Box */
+.page-content {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.9); /* Box putih semi-transparan untuk konten */
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    min-height: 60vh; /* Minimal tinggi konten agar footer turun */
+}
+
+/* Tabel */
+.table {
+    margin-bottom: 20px;
+}
+
+/* Alert Messages */
+.alert {
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+.form-control {
+    border-radius: 5px;
+}
+
+/* Button */
+.btn {
+    border-radius: 5px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .hero {
+        height: 300px;
+        padding: 20px;
+    }
+    .page-content {
+        margin: 10px;
+        padding: 15px;
+    }
+    .navbar-brand img {
+        width: 30px;
+        height: 30px;
+    }
+}

@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Form Pendaftaran{% endblock %}
+{% block content %}
+<h2>Form Pendaftaran Siswa Baru</h2>
+<form method="POST">
+    {{ form.csrf_token }}
+    <h4>Data Siswa</h4>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.nama.label }} {{ form.nama(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.jenis_kelamin.label }} {{ form.jenis_kelamin(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.nisn.label }} {{ form.nisn(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.tempat_lahir.label }} {{ form.tempat_lahir(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.tanggal_lahir.label }} {{ form.tanggal_lahir(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.nik.label }} {{ form.nik(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.agama.label }} {{ form.agama(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.alamat.label }} {{ form.alamat(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-3 mb-3">{{ form.rt.label }} {{ form.rt(class="form-control") }}</div>
+        <div class="col-md-3 mb-3">{{ form.rw.label }} {{ form.rw(class="form-control") }}</div>
+        <div class="col-md-3 mb-3">{{ form.desa.label }} {{ form.desa(class="form-control") }}</div>
+        <div class="col-md-3 mb-3">{{ form.kecamatan.label }} {{ form.kecamatan(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.alat_transportasi.label }} {{ form.alat_transportasi(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.no_hp.label }} {{ form.no_hp(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.email.label }} {{ form.email(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.sekolah_asal.label }} {{ form.sekolah_asal(class="form-control") }}</div>
+    </div>
+    <h4>Data Ayah</h4>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.nama_ayah.label }} {{ form.nama_ayah(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.tahun_lahir_ayah.label }} {{ form.tahun_lahir_ayah(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.jenjang_pendidikan_ayah.label }} {{ form.jenjang_pendidikan_ayah(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.pekerjaan_ayah.label }} {{ form.pekerjaan_ayah(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.penghasilan_ayah.label }} {{ form.penghasilan_ayah(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.nik_ayah.label }} {{ form.nik_ayah(class="form-control") }}</div>
+    </div>
+    <h4>Data Ibu</h4>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.nama_ibu.label }} {{ form.nama_ibu(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.tahun_lahir_ibu.label }} {{ form.tahun_lahir_ibu(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.jenjang_pendidikan_ibu.label }} {{ form.jenjang_pendidikan_ibu(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.pekerjaan_ibu.label }} {{ form.pekerjaan_ibu(class="form-control") }}</div>
+    </div>
+    <div class="row">
+        <div class="col-md-6 mb-3">{{ form.penghasilan_ibu.label }} {{ form.penghasilan_ibu(class="form-control") }}</div>
+        <div class="col-md-6 mb-3">{{ form.nik_ibu.label }} {{ form.nik_ibu(class="form-control") }}</div>
+    </div>
+    {{ form.submit(class="btn btn-primary") }}
+</form>
+{% endblock %}
